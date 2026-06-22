@@ -1,4 +1,37 @@
-#searchbox {
-    display: flex;
-    flex-direction: row;
+body {
+    background-color: #0a0a0a;
+    color: white;
+    font-family: sans-serif;
+    padding: 40px;
+    margin: 0;
+}
+
+h1 {
+    color: #e63946;
+    font-size: 3rem;
+}
+
+.songCard {
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #333;
+}
+
+.songCard h3 {
+    color: #e63946;
+    margin: 0 0 5px 0;
+}
+
+.songCard p {
+    color: #888;
+    margin: 0;
+}
+
+#songBox {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
 }
