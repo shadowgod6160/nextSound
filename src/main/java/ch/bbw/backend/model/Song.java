@@ -108,10 +108,19 @@ public class Song {
         return title;
     }
 
+    public Boolean getLiked() {
+        return liked;
+    }
+
+    public void setLiked(Boolean liked) {
+        this.liked = liked;
+    }
+
     public void setTitle(String title) {
         this.title = title;
     }
 
+    private Boolean liked = false;
     private String title;
     private String album;
     private String artist;

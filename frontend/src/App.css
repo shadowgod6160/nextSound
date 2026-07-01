@@ -2,13 +2,73 @@ body {
     background-color: #0a0a0a;
     color: white;
     font-family: sans-serif;
-    padding: 40px;
     margin: 0;
+    padding: 40px;
 }
 
 h1 {
     color: #e63946;
     font-size: 3rem;
+    margin: 0 0 20px 0;
+}
+
+#appLayout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+#leftPanel {
+    flex: 2;
+}
+
+#rightPanel {
+    flex: 1;
+    position: sticky;
+    top: 40px;
+}
+
+#rightPanel h2 {
+    color: #e63946;
+    margin: 0 0 5px 0;
+}
+
+#selectedTitle {
+    color: #888;
+    margin: 0 0 20px 0;
+    font-size: 0.9rem;
+}
+
+#placeholder {
+    color: #444;
+    margin-top: 80px;
+    text-align: center;
+}
+
+#searchBox {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#searchBox input, #searchBox select {
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #333;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+}
+
+#searchBox input {
+    flex: 1;
+    min-width: 150px;
+}
+
+#songBox {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .songCard {
@@ -17,8 +77,12 @@ h1 {
     align-items: center;
     background-color: #1a1a1a;
     padding: 15px 20px;
-    margin-bottom: 10px;
     border: 1px solid #333;
+    cursor: pointer;
+}
+
+.songCard:hover {
+    border-color: #e63946;
 }
 
 .songInfo h3 {
@@ -42,21 +106,4 @@ h1 {
 .songTags span {
     background: #2a2a2a;
     padding: 4px 10px;
-}
-
-.songCard h3 {
-    color: #e63946;
-    margin: 0 0 5px 0;
-}
-
-.songCard p {
-    color: #888;
-    margin: 0;
-}
-
-#songBox {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    margin-top: 30px;
 }

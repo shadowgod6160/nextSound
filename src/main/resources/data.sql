@@ -1,55 +1,185 @@
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Flashing Lights', 'Graduation', 'Kanye West', 'Hip Hop', 'chill', 'medium', 'English', '2007', 90, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Stronger', 'Graduation', 'Kanye West', 'Hip Hop', 'motivational', 'high', 'English', '2007', 104, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Runaway', 'My Beautiful Dark Twisted Fantasy', 'Kanye West', 'Hip Hop', 'melancholic', 'medium', 'English', '2010', 87, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Power', 'My Beautiful Dark Twisted Fantasy', 'Kanye West', 'Hip Hop', 'motivational', 'high', 'English', '2010', 154, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Hurricane', 'Donda', 'Kanye West', 'Hip Hop', 'melancholic', 'medium', 'English', '2021', 80, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('SICKO MODE', 'ASTROWORLD', 'Travis Scott', 'Hip Hop', 'aggressive', 'high', 'English', '2018', 155, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('90210', 'Rodeo', 'Travis Scott', 'Hip Hop', 'melancholic', 'medium', 'English', '2015', 80, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('FE!N', 'Utopia', 'Travis Scott', 'Hip Hop', 'aggressive', 'high', 'English', '2023', 148, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('After Party', 'Heaven Or Hell', 'Don Toliver', 'R&B', 'chill', 'medium', 'English', '2020', 162, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Private Landing', 'Love Sick', 'Don Toliver', 'R&B', 'chill', 'medium', 'English', '2023', 137, 8, null, null);
-
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Blinding Lights', 'After Hours', 'The Weeknd', 'Pop', 'motivational', 'high', 'English', '2019', 171, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Starboy', 'Starboy', 'The Weeknd', 'R&B', 'dark', 'medium', 'English', '2016', 93, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Save Your Tears', 'After Hours', 'The Weeknd', 'Pop', 'melancholic', 'medium', 'English', '2020', 118, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('God''s Plan', 'Scorpion', 'Drake', 'Hip Hop', 'motivational', 'medium', 'English', '2018', 77, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Hotline Bling', 'Views', 'Drake', 'R&B', 'chill', 'medium', 'English', '2015', 135, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('HUMBLE.', 'DAMN.', 'Kendrick Lamar', 'Hip Hop', 'aggressive', 'high', 'English', '2017', 150, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Money Trees', 'good kid, m.A.A.d city', 'Kendrick Lamar', 'Hip Hop', 'chill', 'medium', 'English', '2012', 72, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('No Role Modelz', '2014 Forest Hills Drive', 'J. Cole', 'Hip Hop', 'motivational', 'medium', 'English', '2014', 100, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('See You Again', 'Flower Boy', 'Tyler, The Creator', 'Hip Hop', 'romantic', 'medium', 'English', '2017', 79, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('EARFQUAKE', 'IGOR', 'Tyler, The Creator', 'R&B', 'romantic', 'medium', 'English', '2019', 80, 9, null, null);
-
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('As It Was', 'Harry''s House', 'Harry Styles', 'Pop', 'happy', 'high', 'English', '2022', 174, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Watermelon Sugar', 'Fine Line', 'Harry Styles', 'Pop', 'happy', 'medium', 'English', '2019', 95, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Shape of You', 'Divide', 'Ed Sheeran', 'Pop', 'happy', 'medium', 'English', '2017', 96, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Perfect', 'Divide', 'Ed Sheeran', 'Pop', 'romantic', 'low', 'English', '2017', 95, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Anti-Hero', 'Midnights', 'Taylor Swift', 'Pop', 'melancholic', 'medium', 'English', '2022', 97, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Blank Space', '1989', 'Taylor Swift', 'Pop', 'happy', 'medium', 'English', '2014', 96, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('bad guy', 'WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?', 'Billie Eilish', 'Pop', 'dark', 'medium', 'English', '2019', 135, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('lovely', '13 Reasons Why: Season 2', 'Billie Eilish', 'Pop', 'melancholic', 'low', 'English', '2018', 115, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Levitating', 'Future Nostalgia', 'Dua Lipa', 'Pop', 'happy', 'high', 'English', '2020', 103, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Don''t Start Now', 'Future Nostalgia', 'Dua Lipa', 'Pop', 'motivational', 'high', 'English', '2019', 124, 10, null, null);
-
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Smells Like Teen Spirit', 'Nevermind', 'Nirvana', 'Rock', 'aggressive', 'high', 'English', '1991', 117, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Come As You Are', 'Nevermind', 'Nirvana', 'Rock', 'melancholic', 'medium', 'English', '1991', 120, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Bohemian Rhapsody', 'A Night at the Opera', 'Queen', 'Rock', 'motivational', 'medium', 'English', '1975', 72, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Another One Bites the Dust', 'The Game', 'Queen', 'Rock', 'dark', 'medium', 'English', '1980', 110, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Sweet Child O'' Mine', 'Appetite for Destruction', 'Guns N'' Roses', 'Rock', 'romantic', 'high', 'English', '1987', 125, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('In the End', 'Hybrid Theory', 'Linkin Park', 'Rock', 'melancholic', 'high', 'English', '2000', 105, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Numb', 'Meteora', 'Linkin Park', 'Rock', 'melancholic', 'high', 'English', '2003', 110, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Seven Nation Army', 'Elephant', 'The White Stripes', 'Rock', 'aggressive', 'high', 'English', '2003', 124, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Mr. Brightside', 'Hot Fuss', 'The Killers', 'Rock', 'happy', 'high', 'English', '2003', 148, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Viva La Vida', 'Viva la Vida or Death and All His Friends', 'Coldplay', 'Pop', 'motivational', 'medium', 'English', '2008', 138, 10, null, null);
-
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Despacito', 'Vida', 'Luis Fonsi', 'Reggaeton', 'happy', 'high', 'Spanish', '2017', 89, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Dákiti', 'El Último Tour Del Mundo', 'Bad Bunny', 'Reggaeton', 'chill', 'medium', 'Spanish', '2020', 110, 10, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Pepas', 'La 167', 'Farruko', 'Reggaeton', 'happy', 'high', 'Spanish', '2021', 130, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Bzrp Music Sessions, Vol. 52', 'Bzrp Music Sessions', 'Bizarrap', 'Reggaeton', 'aggressive', 'high', 'Spanish', '2022', 128, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('La Bachata', 'La Bachata', 'Manuel Turizo', 'Latin Pop', 'romantic', 'medium', 'Spanish', '2022', 125, 9, null, null);
-
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Ohne mein Team', 'Palmen aus Plastik', 'Bonez MC & RAF Camora', 'Hip Hop', 'chill', 'medium', 'German', '2016', 124, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('500 PS', 'Palmen aus Plastik 2', 'Bonez MC & RAF Camora', 'Hip Hop', 'aggressive', 'high', 'German', '2018', 100, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Roller', 'Roller', 'Apache 207', 'Hip Hop', 'happy', 'high', 'German', '2019', 128, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Komet', 'Komet', 'Udo Lindenberg & Apache 207', 'Pop', 'melancholic', 'medium', 'German', '2023', 124, 9, null, null);
-INSERT INTO SONG (title, album, artist, genre, mood, energy, language, release_year, bpm, popularity, image_url, youtube_url) VALUES ('Haus am See', 'Stadtaffe', 'Peter Fox', 'Pop', 'happy', 'medium', 'German', '2008', 95, 9, null, null);
+INSERT INTO song (title, artist, album, image_url, genre, release_year, mood, energy, language)
+VALUES
+    ('Stronger', 'Kanye West', 'Graduation', 'https://lastfm.freetls.fastly.net/i/u/300x300/8ddd1959a2bef460a5149b3e0cf5e18a.png', 'Hip Hop', 2008, 'motivational', 'high', 'English'),
+    ('POWER', 'Kanye West', 'My Beautiful Dark Twisted Fantasy', 'https://lastfm.freetls.fastly.net/i/u/300x300/8a071c4b073625018de5f0ac58727511.png', 'Hip Hop', 2010, 'aggressive', 'high', 'English'),
+    ('Runaway', 'Kanye West', 'My Beautiful Dark Twisted Fantasy', 'https://lastfm.freetls.fastly.net/i/u/300x300/8a071c4b073625018de5f0ac58727511.png', 'Hip Hop', 2010, 'melancholic', 'medium', 'English'),
+    ('Gold Digger', 'Kanye West', 'Late Registration', 'https://lastfm.freetls.fastly.net/i/u/300x300/9c0e7886d750a519c9ec63c30434b483.png', 'Hip Hop', 2009, 'happy', 'high', 'English'),
+    ('Heartless', 'Kanye West', '808s & Heartbreak', 'https://lastfm.freetls.fastly.net/i/u/300x300/a10a67180b666ce93a3bb79c49faca0b.png', 'Hip Hop', 2008, 'melancholic', 'medium', 'English'),
+    ('Flashing Lights', 'Kanye West', 'Graduation', 'https://lastfm.freetls.fastly.net/i/u/300x300/8ddd1959a2bef460a5149b3e0cf5e18a.png', 'Hip Hop', 2009, 'dark', 'medium', 'English'),
+    ('SICKO MODE', 'Travis Scott', 'ASTROWORLD', 'https://lastfm.freetls.fastly.net/i/u/300x300/4386a469e620103f8436b3e969075959.png', 'Hip Hop', 2019, 'dark', 'high', 'English'),
+    ('goosebumps', 'Travis Scott', 'Birds in the Trap Sing McKnight', 'https://lastfm.freetls.fastly.net/i/u/300x300/2355ddd5cc081cf633037ae0dc9cfc49.png', 'Hip Hop', 2021, 'dark', 'medium', 'English'),
+    ('FE!N', 'Travis Scott', 'UTOPIA', 'https://lastfm.freetls.fastly.net/i/u/300x300/6644c67eaa3669676252d3190f9b019f.png', 'Hip Hop', 2023, 'aggressive', 'high', 'English'),
+    ('Antidote', 'Travis Scott', NULL, NULL, 'Hip Hop', 2022, 'dark', 'high', 'English'),
+    ('BUTTERFLY EFFECT', 'Travis Scott', 'ASTROWORLD', 'https://lastfm.freetls.fastly.net/i/u/300x300/4386a469e620103f8436b3e969075959.png', 'Hip Hop', 2021, 'chill', 'medium', 'English'),
+    ('Lose Yourself', 'Eminem', 'Curtain Call: The Hits', 'https://lastfm.freetls.fastly.net/i/u/300x300/b6d7acf39479b08acaf91523dc1161c3.png', 'Hip Hop', 2008, 'motivational', 'high', 'English'),
+    ('Without Me', 'Eminem', 'The Eminem Show', 'https://lastfm.freetls.fastly.net/i/u/300x300/74768435b4f70689863aa76f888d62a3.png', 'Hip Hop', 2008, 'happy', 'high', 'English'),
+    ('The Real Slim Shady', 'Eminem', 'The Marshall Mathers LP', 'https://lastfm.freetls.fastly.net/i/u/300x300/a38c6a72117f413ec11534c214947b13.png', 'Hip Hop', 2018, 'aggressive', 'high', 'English'),
+    ('Stan', 'Eminem', 'The Marshall Mathers LP', 'https://lastfm.freetls.fastly.net/i/u/300x300/a38c6a72117f413ec11534c214947b13.png', 'Hip Hop', 2009, 'dark', 'medium', 'English'),
+    ('Till I Collapse', 'Eminem', 'The White Rapper Show', 'https://lastfm.freetls.fastly.net/i/u/300x300/44974c20d9c9b8fd0fac1d4116cb64a3.png', 'Hip Hop', 2010, 'motivational', 'high', 'English'),
+    ('Blinding Lights', 'The Weeknd', 'Now 35', 'https://lastfm.freetls.fastly.net/i/u/300x300/ecc64c90ec197c6769cee4297cac7b9c.png', 'R&B', 2019, 'melancholic', 'high', 'English'),
+    ('Starboy', 'The Weeknd', 'Now That''s What I Call Music, Vol. 61', 'https://lastfm.freetls.fastly.net/i/u/300x300/bf688af6ef90d242755557a888304c60.png', 'R&B', 2016, 'dark', 'high', 'English'),
+    ('The Hills', 'The Weeknd', 'Beauty Behind the Madness', 'https://lastfm.freetls.fastly.net/i/u/300x300/9ea87cbc2865f38105cc1aecc49bfa82.png', 'R&B', 2016, 'dark', 'high', 'English'),
+    ('Save Your Tears', 'The Weeknd', 'Hit Connection 2021.1', 'https://lastfm.freetls.fastly.net/i/u/300x300/cc0ee6f420361941582ec65048b3e0d4.png', 'R&B', 2021, 'melancholic', 'medium', 'English'),
+    ('Die for You', 'The Weeknd', 'Starboy', 'https://lastfm.freetls.fastly.net/i/u/300x300/08e3f15aca0423b084fb49f342756f3b.png', 'R&B', 2021, 'romantic', 'medium', 'English'),
+    ('Blank Space', 'Taylor Swift', '1989', 'https://lastfm.freetls.fastly.net/i/u/300x300/fd378412e92480577c0f2a4463c8998a.png', 'Pop', 2014, 'dark', 'medium', 'English'),
+    ('Shake It Off', 'Taylor Swift', '1989', 'https://lastfm.freetls.fastly.net/i/u/300x300/fd378412e92480577c0f2a4463c8998a.png', 'Pop', 2014, 'happy', 'high', 'English'),
+    ('Cruel Summer', 'Taylor Swift', 'Lover', 'https://lastfm.freetls.fastly.net/i/u/300x300/13c3fd969ea2d962c92d064884086e46.png', 'Pop', 2019, 'romantic', 'high', 'English'),
+    ('Love Story', 'Taylor Swift', 'Fearless', 'https://lastfm.freetls.fastly.net/i/u/300x300/acdd1489ea27beb10b07c58ffdb99a83.png', 'Pop', 2009, 'romantic', 'medium', 'English'),
+    ('Anti-Hero', 'Taylor Swift', 'Midnights [Clean]', 'https://lastfm.freetls.fastly.net/i/u/300x300/cbfa0b1b932a94bb930302e3b2d18b75.png', 'Pop', 2022, 'melancholic', 'medium', 'English'),
+    ('You Belong with Me', 'Taylor Swift', 'Fearless', 'https://lastfm.freetls.fastly.net/i/u/300x300/acdd1489ea27beb10b07c58ffdb99a83.png', 'Pop', 2009, 'romantic', 'medium', 'English'),
+    ('God''s Plan', 'Drake', 'Scary Hours', 'https://lastfm.freetls.fastly.net/i/u/300x300/3db7c5937887fe0ab5cfc9cc464d927c.png', 'Hip Hop', 2018, 'motivational', 'medium', 'English'),
+    ('One Dance', 'Drake', 'NOW That''s What I Call Music! 95', 'https://lastfm.freetls.fastly.net/i/u/300x300/6d78d245a7182eaaff76bb454ac878d1.png', 'Hip Hop', 2016, 'chill', 'medium', 'English'),
+    ('Hotline Bling', 'Drake', 'Views', 'https://lastfm.freetls.fastly.net/i/u/300x300/99e7715edfbd4c4519e3483a1779d574.png', 'Hip Hop', 2015, 'melancholic', 'medium', 'English'),
+    ('Nice for What', 'Drake', 'Nice for What', 'https://lastfm.freetls.fastly.net/i/u/300x300/cec04030574f19f86692019701fb0ef1.png', 'Hip Hop', 2018, 'motivational', 'high', 'English'),
+    ('Headlines', 'Drake', 'Take Care', 'https://lastfm.freetls.fastly.net/i/u/300x300/87079d08fe90541db827b7ddd08a30c7.png', 'Hip Hop', 2011, 'motivational', 'medium', 'English'),
+    ('Nonstop', 'Drake', 'Non-stop', 'https://lastfm.freetls.fastly.net/i/u/300x300/6f28769a22c494f194c38cc3c821109c.png', 'Hip Hop', 2022, 'aggressive', 'high', 'English'),
+    ('HUMBLE.', 'Kendrick Lamar', 'DAMN.', 'https://lastfm.freetls.fastly.net/i/u/300x300/8a59ed3a9c71cb5113325e2026889e4a.png', 'Hip Hop', 2017, 'aggressive', 'high', 'English'),
+    ('Not Like Us', 'Kendrick Lamar', 'Not Like Us', 'https://lastfm.freetls.fastly.net/i/u/300x300/ad04999220beed1745aa499653cd84bd.png', 'Hip Hop', 2024, 'aggressive', 'high', 'English'),
+    ('Alright', 'Kendrick Lamar', 'To Pimp a Butterfly', 'https://lastfm.freetls.fastly.net/i/u/300x300/86b35c4eb3c479da49c915d8771bbd1a.png', 'Hip Hop', 2015, 'motivational', 'high', 'English'),
+    ('Money Trees', 'Kendrick Lamar', 'good kid, m.A.A.d city', 'https://lastfm.freetls.fastly.net/i/u/300x300/48628c6af67db437b0b9ff156b2c1085.png', 'Hip Hop', 2012, 'chill', 'medium', 'English'),
+    ('DNA.', 'Kendrick Lamar', 'DAMN. COLLECTORS EDITION.', 'https://lastfm.freetls.fastly.net/i/u/300x300/60606c1fd036ad2583818cf2f4283e75.png', 'Hip Hop', 2017, 'aggressive', 'high', 'English'),
+    ('Billie Jean', 'Michael Jackson', 'Thriller 25 Super Deluxe Edition', 'https://lastfm.freetls.fastly.net/i/u/300x300/6e2894e4edba9f42ee448670a59fc12e.png', 'Pop', 2008, 'dark', 'medium', 'English'),
+    ('Thriller', 'Michael Jackson', 'Thriller 25 Super Deluxe Edition', 'https://lastfm.freetls.fastly.net/i/u/300x300/6e2894e4edba9f42ee448670a59fc12e.png', 'Pop', 2008, 'dark', 'high', 'English'),
+    ('Beat It', 'Michael Jackson', 'The Essential Michael Jackson', 'https://lastfm.freetls.fastly.net/i/u/300x300/36577e77dabeb2aed157e98c8924d436.png', 'Pop', 2008, 'aggressive', 'high', 'English'),
+    ('Man in the Mirror', 'Michael Jackson', 'The Essential Michael Jackson', 'https://lastfm.freetls.fastly.net/i/u/300x300/36577e77dabeb2aed157e98c8924d436.png', 'Pop', 2008, 'motivational', 'medium', 'English'),
+    ('Smooth Criminal', 'Michael Jackson', 'Bad', 'https://lastfm.freetls.fastly.net/i/u/300x300/8860bfd3ea86680bac8cb2decae33f06.png', 'Pop', 2008, 'dark', 'high', 'English'),
+    ('No Idea', 'Don Toliver', 'No Idea', 'https://lastfm.freetls.fastly.net/i/u/300x300/81f06ce113cebb2f21159c108bc34ee6.png', 'Hip Hop', 2022, 'chill', 'medium', 'English'),
+    ('After Party', 'Don Toliver', 'Heaven or Hell', 'https://lastfm.freetls.fastly.net/i/u/300x300/778e527ba305e1d65d002df7ac9b7fa5.png', 'Hip Hop', 2021, 'happy', 'high', 'English'),
+    ('Cardigan', 'Don Toliver', 'Heaven or Hell', 'https://lastfm.freetls.fastly.net/i/u/300x300/778e527ba305e1d65d002df7ac9b7fa5.png', 'Hip Hop', 2021, 'chill', 'medium', 'English'),
+    ('In Da Club', '50 Cent', 'Get Rich or Die Tryin''', 'https://lastfm.freetls.fastly.net/i/u/300x300/0df88df2ca9e67709d7a73a3553db7a1.png', 'Hip Hop', 2008, 'happy', 'high', 'English'),
+    ('Many Men (Wish Death)', '50 Cent', 'Get Rich or Die Tryin''', 'https://lastfm.freetls.fastly.net/i/u/300x300/0df88df2ca9e67709d7a73a3553db7a1.png', 'Hip Hop', 2021, 'dark', 'medium', 'English'),
+    ('Candy Shop', '50 Cent', 'The Massacre (re-issue)', 'https://lastfm.freetls.fastly.net/i/u/300x300/16d2b8fadd177cc856c8493a42667076.png', 'Hip Hop', 2009, 'romantic', 'medium', 'English'),
+    ('Back in Black', 'AC/DC', 'Back in Black', 'https://lastfm.freetls.fastly.net/i/u/300x300/3d359b955132742bc2fc3eacdff90b8c.png', 'Rock', 2008, 'aggressive', 'high', 'English'),
+    ('Thunderstruck', 'AC/DC', 'The Razors Edge', 'https://lastfm.freetls.fastly.net/i/u/300x300/98390dad3bf6d7a28294106da6941e19.png', 'Rock', 2009, 'aggressive', 'high', 'English'),
+    ('Highway to Hell', 'AC/DC', 'The Very Best', 'https://lastfm.freetls.fastly.net/i/u/300x300/23881b7980501c489f41bd19ea78a1e6.png', 'Rock', 2008, 'aggressive', 'high', 'English'),
+    ('Magnolia', 'Playboi Carti', 'Playboi Carti', 'https://lastfm.freetls.fastly.net/i/u/300x300/9115b9fbc7cf8db99d504319cdf6bd90.png', 'Hip Hop', 2017, 'happy', 'high', 'English'),
+    ('Sky', 'Playboi Carti', 'Hip & Hop Gang', 'https://lastfm.freetls.fastly.net/i/u/300x300/893d19a9820be76e0b83ed34f898be7b.png', 'Hip Hop', 2021, 'chill', 'medium', 'English'),
+    ('wokeuplikethis*', 'Playboi Carti', 'Playboi Carti', 'https://lastfm.freetls.fastly.net/i/u/300x300/9115b9fbc7cf8db99d504319cdf6bd90.png', 'Hip Hop', 2021, 'aggressive', 'high', 'English'),
+    ('Mask Off', 'Future', 'Mask Off', 'https://lastfm.freetls.fastly.net/i/u/300x300/006c8172154f86e7bb610a9ab2660ab9.png', 'Hip Hop', 2022, 'dark', 'medium', 'English'),
+    ('March Madness', 'Future', 'March Madness', 'https://lastfm.freetls.fastly.net/i/u/300x300/ab0bcbab032d982687561748d7f6a44e.png', 'Hip Hop', 2023, 'aggressive', 'high', 'English'),
+    ('Low Life', 'Future', NULL, NULL, 'Hip Hop', 2016, 'dark', 'medium', 'English'),
+    ('No Role Modelz', 'J. Cole', '2014 Forest Hills Drive', 'https://lastfm.freetls.fastly.net/i/u/300x300/1e35fab5d284a3e5b7b54596227f2c2e.png', 'Hip Hop', 2020, 'chill', 'medium', 'English'),
+    ('MIDDLE CHILD', 'J. Cole', 'Vinyl Warning', 'https://lastfm.freetls.fastly.net/i/u/300x300/31bb09ddb60cb160b563bc2515d5cd5e.png', 'Hip Hop', 2021, 'motivational', 'high', 'English'),
+    ('Wet Dreamz', 'J. Cole', '2014 Forest Hills Drive', 'https://lastfm.freetls.fastly.net/i/u/300x300/1e35fab5d284a3e5b7b54596227f2c2e.png', 'Hip Hop', 2021, 'romantic', 'medium', 'English'),
+    ('Creepin''', 'Metro Boomin', 'Creepin''', 'https://lastfm.freetls.fastly.net/i/u/300x300/cef4fbf8b3d813a7d6abc587e6a7ea99.png', 'Hip Hop', 2026, 'melancholic', 'medium', 'English'),
+    ('Superhero', 'Metro Boomin', NULL, NULL, 'Hip Hop', NULL, 'dark', 'high', 'English'),
+    ('Space Cadet', 'Metro Boomin', 'Not All Heroes Wear Capes', 'https://lastfm.freetls.fastly.net/i/u/300x300/005d18fdc08496b2674fb8e768e986b1.png', 'Hip Hop', NULL, 'chill', 'medium', 'English'),
+    ('rockstar', 'Post Malone', 'rockstar (feat. 21 Savage)', 'https://lastfm.freetls.fastly.net/i/u/300x300/3ddb73a96bfd79c9f9b049e98e9603b5.png', 'Hip Hop', 2017, 'dark', 'medium', 'English'),
+    ('Sunflower', 'Post Malone', 'TIK & TOK  -SNS NO.1 DJ MIX-', 'https://lastfm.freetls.fastly.net/i/u/300x300/ee8ec083b4d273daacd8f0ca58f35695.png', 'Pop', NULL, 'happy', 'medium', 'English'),
+    ('Circles', 'Post Malone', 'Now That''s What I Call Music! Vol. 73', 'https://lastfm.freetls.fastly.net/i/u/300x300/8d5a82de4881fa8e068b18eb7bbfd30b.png', 'Pop', 2019, 'melancholic', 'medium', 'English'),
+    ('Dakiti', 'Bad Bunny', 'Grandes Éxitos', 'https://lastfm.freetls.fastly.net/i/u/300x300/2fbf68131ac846ee0a9b4ce0996f3c4a.png', 'Reggaeton', NULL, 'romantic', 'medium', 'Spanish'),
+    ('Titi Me Pregunto', 'Bad Bunny', NULL, NULL, 'Reggaeton', NULL, 'happy', 'high', 'Spanish'),
+    ('MONACO', 'Bad Bunny', 'nadie sabe lo que va a pasar mañana', 'https://lastfm.freetls.fastly.net/i/u/300x300/a2ac0a222d699b52da57959612b1a9cc.png', 'Reggaeton', NULL, 'aggressive', 'high', 'Spanish'),
+    ('Umbrella', 'Rihanna', 'Good Girl Gone Bad', 'https://lastfm.freetls.fastly.net/i/u/300x300/aa254b77897ce330348b1be77edfe6bf.png', 'Pop', 2013, 'happy', 'high', 'English'),
+    ('Diamonds', 'Rihanna', 'Diamonds', 'https://lastfm.freetls.fastly.net/i/u/300x300/a2d30ac6ef004b0f9ccd01a0c69aaac0.png', 'Pop', 2012, 'motivational', 'medium', 'English'),
+    ('Work', 'Rihanna', 'ANTI', 'https://lastfm.freetls.fastly.net/i/u/300x300/0e21b3cd15b8e3bdeb7e8946effd5d8c.png', 'Reggaeton', 2016, 'romantic', 'high', 'English'),
+    ('Single Ladies', 'Beyoncé', 'I Am... Sasha Fierce', 'https://lastfm.freetls.fastly.net/i/u/300x300/e0f833ab17a143ef67a398e67fd14393.png', 'Pop', NULL, 'motivational', 'high', 'English'),
+    ('Halo', 'Beyoncé', 'I Am... Sasha Fierce', 'https://lastfm.freetls.fastly.net/i/u/300x300/e0f833ab17a143ef67a398e67fd14393.png', 'Pop', 2009, 'romantic', 'medium', 'English'),
+    ('TEXAS HOLD ''EM', 'Beyoncé', 'TEXAS HOLD ’EM', 'https://lastfm.freetls.fastly.net/i/u/300x300/835345e841189533cbad6cabc397173d.png', 'Pop', 2024, 'happy', 'high', 'English'),
+    ('Shape of You', 'Ed Sheeran', '÷ (Deluxe)', 'https://lastfm.freetls.fastly.net/i/u/300x300/5c808e167d1af3d4c89e711e3baaf8ab.png', 'Pop', 2017, 'romantic', 'high', 'English'),
+    ('Perfect', 'Ed Sheeran', '÷ (Deluxe)', 'https://lastfm.freetls.fastly.net/i/u/300x300/5c808e167d1af3d4c89e711e3baaf8ab.png', 'Pop', 2017, 'romantic', 'low', 'English'),
+    ('Thinking Out Loud', 'Ed Sheeran', 'x (Deluxe Edition)', 'https://lastfm.freetls.fastly.net/i/u/300x300/d904dd085fb44fabcfd0834b8d2a5d92.png', 'Pop', 2022, 'romantic', 'low', 'English'),
+    ('bad guy', 'Billie Eilish', 'WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?', 'https://lastfm.freetls.fastly.net/i/u/300x300/c2652de4809e5b4349565518b34b85ca.png', 'Pop', 2019, 'dark', 'medium', 'English'),
+    ('BIRDS OF A FEATHER', 'Billie Eilish', 'HIT ME HARD AND SOFT', 'https://lastfm.freetls.fastly.net/i/u/300x300/6db576307ee7bdd81056432542b6bab7.png', 'Pop', 2024, 'romantic', 'medium', 'English'),
+    ('everything i wanted', 'Billie Eilish', 'Now That''s What I Call Music! Vol. 74', 'https://lastfm.freetls.fastly.net/i/u/300x300/0fd8133542c37ab2354b878494591126.png', 'Pop', 2020, 'melancholic', 'low', 'English'),
+    ('Levitating', 'Dua Lipa', 'Future Nostalgia (édition française)', 'https://lastfm.freetls.fastly.net/i/u/300x300/25e496cfc0f7fa87f864ee2266c0b823.png', 'Pop', 2020, 'happy', 'high', 'English'),
+    ('Don''t Start Now', 'Dua Lipa', 'Housework Songs', 'https://lastfm.freetls.fastly.net/i/u/300x300/197287790ae9532a1a0cc47e9c95aca0.png', 'Pop', 2019, 'motivational', 'high', 'English'),
+    ('Houdini', 'Dua Lipa', 'Houdini', 'https://lastfm.freetls.fastly.net/i/u/300x300/04039704db43b335c2591288ec67d686.png', 'Pop', 2023, 'happy', 'high', 'English'),
+    ('Kill Bill', 'SZA', 'SOS', 'https://lastfm.freetls.fastly.net/i/u/300x300/b2cfb5bdf137f4d6293565205965750f.png', 'R&B', 2022, 'dark', 'medium', 'English'),
+    ('Snooze', 'SZA', 'SOS', 'https://lastfm.freetls.fastly.net/i/u/300x300/b2cfb5bdf137f4d6293565205965750f.png', 'R&B', 2023, 'romantic', 'low', 'English'),
+    ('Good Days', 'SZA', 'Hits 8 - as Grandes Músicas do Momento', 'https://lastfm.freetls.fastly.net/i/u/300x300/4b3cfd26e56dcaa60ab49f11ba632c53.png', 'R&B', 2020, 'chill', 'low', 'English'),
+    ('Lucid Dreams', 'Juice WRLD', 'Random Songs', 'https://lastfm.freetls.fastly.net/i/u/300x300/781a0d0cebdc4d1b264c58783af81ec3.png', 'Hip Hop', 2019, 'melancholic', 'medium', 'English'),
+    ('All Girls Are the Same', 'Juice WRLD', 'Hip Hop Mania', 'https://lastfm.freetls.fastly.net/i/u/300x300/532ae5f8df8dae1c1711ebae78341fa1.png', 'Hip Hop', 2019, 'melancholic', 'medium', 'English'),
+    ('Robbery', 'Juice WRLD', 'Gaming Hits', 'https://lastfm.freetls.fastly.net/i/u/300x300/82547bcae88d9b56f6f51da96920546f.png', 'Hip Hop', 2019, 'melancholic', 'medium', 'English'),
+    ('Drip Too Hard', 'Lil Baby', 'Up and Coming Rap', 'https://lastfm.freetls.fastly.net/i/u/300x300/8c78aa84976c0f93388e4ed95ec196ec.png', 'Hip Hop', NULL, 'motivational', 'high', 'English'),
+    ('The Bigger Picture', 'Lil Baby', 'Motown: The Revolution', 'https://lastfm.freetls.fastly.net/i/u/300x300/a522f6712ddcb74c8e68e36ed95d7b2b.png', 'Hip Hop', 2021, 'motivational', 'medium', 'English'),
+    ('Freestyle', 'Lil Baby', 'Too Hard', 'https://lastfm.freetls.fastly.net/i/u/300x300/99d0a5dbd78cd925d9ce5dbdab4a3338.png', 'Hip Hop', NULL, 'aggressive', 'high', 'English'),
+    ('Bank Account', '21 Savage', 'Issa Album', 'https://lastfm.freetls.fastly.net/i/u/300x300/8c448cdd3dd444b99730b0fb2882f637.png', 'Hip Hop', 2021, 'dark', 'high', 'English'),
+    ('redrum', '21 Savage', 'american dream', 'https://lastfm.freetls.fastly.net/i/u/300x300/a7dcf5182b8027d164ce1da8c2bc4a3f.png', 'Hip Hop', 2024, 'dark', 'high', 'English'),
+    ('a lot', '21 Savage', 'i am > i was', 'https://lastfm.freetls.fastly.net/i/u/300x300/7ea88aad00e82f4927d1aea1e30922eb.png', 'Hip Hop', 2021, 'melancholic', 'medium', 'English'),
+    ('Smells Like Teen Spirit', 'Nirvana', 'Nevermind', 'https://lastfm.freetls.fastly.net/i/u/300x300/e8693de0a153e609b3eaebb42d62e8be.png', 'Rock', 2008, 'aggressive', 'high', 'English'),
+    ('Come as You Are', 'Nirvana', 'Nevermind', 'https://lastfm.freetls.fastly.net/i/u/300x300/e8693de0a153e609b3eaebb42d62e8be.png', 'Rock', 2008, 'melancholic', 'medium', 'English'),
+    ('Heart-Shaped Box', 'Nirvana', 'In Utero', 'https://lastfm.freetls.fastly.net/i/u/300x300/f8b772fdce8284a7c20cc254c7b32796.png', 'Rock', 2008, 'dark', 'high', 'English'),
+    ('Enter Sandman', 'Metallica', 'Metallica', 'https://lastfm.freetls.fastly.net/i/u/300x300/d6a960e23328230e5e203007b7690cde.png', 'Rock', 2008, 'dark', 'high', 'English'),
+    ('Nothing Else Matters', 'Metallica', 'Metallica', 'https://lastfm.freetls.fastly.net/i/u/300x300/d6a960e23328230e5e203007b7690cde.png', 'Rock', 2008, 'romantic', 'low', 'English'),
+    ('Master of Puppets', 'Metallica', 'Master of Puppets', 'https://lastfm.freetls.fastly.net/i/u/300x300/0f12c8b74180851d92f7c137f6c3dc18.png', 'Rock', 2008, 'aggressive', 'high', 'English'),
+    ('Sweet Child o'' Mine', 'Guns N'' Roses', 'Appetite for Destruction', 'https://lastfm.freetls.fastly.net/i/u/300x300/fe3783f447dca320d9ea3c8042ee7db4.png', 'Rock', 2008, 'romantic', 'high', 'English'),
+    ('Welcome to the Jungle', 'Guns N'' Roses', 'Appetite for Destruction', 'https://lastfm.freetls.fastly.net/i/u/300x300/fe3783f447dca320d9ea3c8042ee7db4.png', 'Rock', 2008, 'aggressive', 'high', 'English'),
+    ('Paradise City', 'Guns N'' Roses', 'Appetite for Destruction', 'https://lastfm.freetls.fastly.net/i/u/300x300/fe3783f447dca320d9ea3c8042ee7db4.png', 'Rock', 2009, 'happy', 'high', 'English'),
+    ('Bohemian Rhapsody', 'Queen', 'Greatest Hits', 'https://lastfm.freetls.fastly.net/i/u/300x300/03beaee047a99a75c8347461094c2344.png', 'Rock', 2008, 'melancholic', 'high', 'English'),
+    ('Don''t Stop Me Now', 'Queen', 'Greatest Hits', 'https://lastfm.freetls.fastly.net/i/u/300x300/03beaee047a99a75c8347461094c2344.png', 'Rock', 2008, 'happy', 'high', 'English'),
+    ('Another One Bites the Dust', 'Queen', 'Greatest Hits', 'https://lastfm.freetls.fastly.net/i/u/300x300/03beaee047a99a75c8347461094c2344.png', 'Rock', 2008, 'dark', 'high', 'English'),
+    ('Say So', 'Doja Cat', 'Now 35', 'https://lastfm.freetls.fastly.net/i/u/300x300/ecc64c90ec197c6769cee4297cac7b9c.png', 'Pop', 2020, 'romantic', 'medium', 'English'),
+    ('Paint the Town Red', 'Doja Cat', 'Paint the Town Red', 'https://lastfm.freetls.fastly.net/i/u/300x300/62ec57b826d21856fa65ec1d09cedd08.png', 'Hip Hop', 2023, 'aggressive', 'high', 'English'),
+    ('Woman', 'Doja Cat', 'Bravo The Hits 2021', 'https://lastfm.freetls.fastly.net/i/u/300x300/1efb7602c0f898e15575c256273dea2a.png', 'Pop', 2021, 'romantic', 'medium', 'English'),
+    ('7 rings', 'Ariana Grande', 'Les Hits de Gulli Eté 2019', 'https://lastfm.freetls.fastly.net/i/u/300x300/1542b2ad2ddb735b9bcff50208bd2c97.png', 'Hip Hop', 2019, 'motivational', 'high', 'English'),
+    ('thank u, next', 'Ariana Grande', 'Haynes: In the Car… Pop Anthems Sing‐A‐Long', 'https://lastfm.freetls.fastly.net/i/u/300x300/bea2060e1d745717e7373bcbfed6a002.png', 'Pop', 2018, 'motivational', 'medium', 'English'),
+    ('we can''t be friends', 'Ariana Grande', 'Hit Connection Best Of 2024', 'https://lastfm.freetls.fastly.net/i/u/300x300/d342c4771e8d63ecebea3480efb3efe5.png', 'Pop', NULL, 'melancholic', 'medium', 'English'),
+    ('drivers license', 'Olivia Rodrigo', 'Good Songs', 'https://lastfm.freetls.fastly.net/i/u/300x300/c4675ae2f324c95b9e90280a3aa2a0e3.png', 'Pop', 2021, 'melancholic', 'low', 'English'),
+    ('good 4 u', 'Olivia Rodrigo', 'Best of Today', 'https://lastfm.freetls.fastly.net/i/u/300x300/a6a1500c2bd0e68b09ed3d2f4dbcb556.png', 'Rock', 2021, 'aggressive', 'high', 'English'),
+    ('vampire', 'Olivia Rodrigo', 'vampire', 'https://lastfm.freetls.fastly.net/i/u/300x300/374d84241878b54aa716bceefd66abd4.png', 'Rock', 2023, 'dark', 'medium', 'English'),
+    ('Stay', 'The Kid LAROI', NULL, NULL, 'Hip Hop', NULL, 'romantic', 'high', 'English'),
+    ('WITHOUT YOU', 'The Kid LAROI', 'NRJ party hits 2021', 'https://lastfm.freetls.fastly.net/i/u/300x300/ed5e243b82eaaac4cff86993b5addd4f.png', 'Hip Hop', 2021, 'melancholic', 'medium', 'English'),
+    ('NIGHTS LIKE THIS', 'The Kid LAROI', 'THE FIRST TIME [Clean] [Clean]', 'https://lastfm.freetls.fastly.net/i/u/300x300/272c7cbc375fb3594ed6023724d3d025.png', 'Hip Hop', 2023, 'melancholic', 'low', 'English'),
+    ('XO TOUR Llif3', 'Lil Uzi Vert', 'XO TOUR Llif3', 'https://lastfm.freetls.fastly.net/i/u/300x300/cb5cda6c51dcbb100b1094659d18f372.png', 'Hip Hop', 2017, 'melancholic', 'high', 'English'),
+    ('Just Wanna Rock', 'Lil Uzi Vert', 'Just Wanna Rock - Single', 'https://lastfm.freetls.fastly.net/i/u/300x300/9912073066ac1115988aa65023dbc6b6.png', 'Hip Hop', 2022, 'happy', 'high', 'English'),
+    ('20 Min', 'Lil Uzi Vert', 'Luv Is Rage 2 (Deluxe)', 'https://lastfm.freetls.fastly.net/i/u/300x300/dd7df4864af8cf12a2f3b736c47c4315.png', 'Hip Hop', 2021, 'chill', 'medium', 'English'),
+    ('fukumean', 'Gunna', 'a Gift & a Curse', 'https://lastfm.freetls.fastly.net/i/u/300x300/668aedd783a87c9cbd4eca09c68e379e.png', 'Hip Hop', 2023, 'aggressive', 'high', 'English'),
+    ('PUSHIN P', 'Gunna', 'Warner Time 02: International Hits Compilation 2022', 'https://lastfm.freetls.fastly.net/i/u/300x300/348bc293631f6ef00124d47a55f27ee2.png', 'Hip Hop', NULL, 'motivational', 'high', 'English'),
+    ('Too Easy', 'Gunna', 'Too Easy', 'https://lastfm.freetls.fastly.net/i/u/300x300/7e8330e70201ef21ab5ab82e563eb07a.png', 'Hip Hop', 2026, 'chill', 'medium', 'English'),
+    ('Outside Today', 'NBA YoungBoy', NULL, NULL, 'Hip Hop', NULL, 'aggressive', 'high', 'English'),
+    ('Lonely Child', 'NBA YoungBoy', NULL, NULL, 'Hip Hop', NULL, 'melancholic', 'medium', 'English'),
+    ('Under the Influence', 'Chris Brown', 'Indigo (Extended)', 'https://lastfm.freetls.fastly.net/i/u/300x300/ad53a2b1eedf5d63c4fbc9bf3dd05a02.png', 'R&B', 2022, 'romantic', 'medium', 'English'),
+    ('With You', 'Chris Brown', 'Exclusive', 'https://lastfm.freetls.fastly.net/i/u/300x300/7b5e231deea84de887aa63b503f94fd6.png', 'R&B', 2008, 'romantic', 'medium', 'English'),
+    ('No Guidance', 'Chris Brown', 'Indigo', 'https://lastfm.freetls.fastly.net/i/u/300x300/d113179e77b9cc2d54528d77014e85a1.png', 'R&B', NULL, 'romantic', 'medium', 'English'),
+    ('Yeah!', 'Usher', 'Confessions', 'https://lastfm.freetls.fastly.net/i/u/300x300/d3c4b1e706ef4fb69f5ba203b730b37c.png', 'R&B', 2009, 'happy', 'high', 'English'),
+    ('DJ Got Us Fallin'' In Love', 'Usher', 'Versus', 'https://lastfm.freetls.fastly.net/i/u/300x300/98186efde7082f054171f6db9fa4c3d4.png', 'R&B', 2011, 'happy', 'high', 'English'),
+    ('My Boo', 'Usher', 'Confessions', 'https://lastfm.freetls.fastly.net/i/u/300x300/d3c4b1e706ef4fb69f5ba203b730b37c.png', 'R&B', 2026, 'romantic', 'medium', 'English'),
+    ('Just the Way You Are', 'Bruno Mars', 'Doo-Wops & Hooligans', 'https://lastfm.freetls.fastly.net/i/u/300x300/c3c4dde679eb3436694c2411fe0ff15c.png', 'Pop', 2010, 'romantic', 'medium', 'English'),
+    ('Uptown Funk', 'Bruno Mars', 'QMusic Top 1000 - 2018', 'https://lastfm.freetls.fastly.net/i/u/300x300/fe8097a41676e74627cedea391c61814.png', 'Pop', NULL, 'happy', 'high', 'English'),
+    ('24K Magic', 'Bruno Mars', '24K Magic', 'https://lastfm.freetls.fastly.net/i/u/300x300/f18dc30b48412484b34ebff24ba615be.png', 'Pop', 2016, 'happy', 'high', 'English'),
+    ('Viva la Vida', 'Coldplay', 'Viva la Vida or Death and All His Friends', 'https://lastfm.freetls.fastly.net/i/u/300x300/df7ea51b2826b60175d4c332e0f7b8ca.png', 'Rock', 2008, 'motivational', 'high', 'English'),
+    ('Yellow', 'Coldplay', 'Parachutes', 'https://lastfm.freetls.fastly.net/i/u/300x300/5fbcfb7258117e88cb73b45e25c88b01.png', 'Rock', 2008, 'romantic', 'low', 'English'),
+    ('The Scientist', 'Coldplay', 'A Rush of Blood to the Head', 'https://lastfm.freetls.fastly.net/i/u/300x300/a61e3c7b85303555ebac49fa460a17c3.png', 'Rock', 2009, 'melancholic', 'low', 'English'),
+    ('Believer', 'Imagine Dragons', 'Evolve', 'https://lastfm.freetls.fastly.net/i/u/300x300/8c77e9f509c4dd3bca8d3ac6b5344ce5.png', 'Rock', 2017, 'motivational', 'high', 'English'),
+    ('Radioactive', 'Imagine Dragons', 'Night Visions', 'https://lastfm.freetls.fastly.net/i/u/300x300/ecae82853b784726c7e2c4e2ba55a4fd.png', 'Rock', 2013, 'dark', 'high', 'English'),
+    ('Thunder', 'Imagine Dragons', 'Evolve', 'https://lastfm.freetls.fastly.net/i/u/300x300/8c77e9f509c4dd3bca8d3ac6b5344ce5.png', 'Rock', 2017, 'motivational', 'high', 'English'),
+    ('In the End', 'Linkin Park', 'Hybrid Theory (Bonus Track Version)', 'https://lastfm.freetls.fastly.net/i/u/300x300/53a7bd85bc99272900f620792bf43452.png', 'Rock', 2008, 'melancholic', 'high', 'English'),
+    ('Numb', 'Linkin Park', 'Meteora', 'https://lastfm.freetls.fastly.net/i/u/300x300/fee069a98672ac3719f6c766ff6f0f9c.png', 'Rock', 2009, 'melancholic', 'high', 'English'),
+    ('The Emptiness Machine', 'Linkin Park', 'The Emptiness Machine', 'https://lastfm.freetls.fastly.net/i/u/300x300/d332233685959749cd64060ce4edafad.png', 'Rock', 2024, 'dark', 'high', 'English'),
+    ('Californication', 'Red Hot Chili Peppers', 'Californication', 'https://lastfm.freetls.fastly.net/i/u/300x300/1469e23c2f2b476b9ca68f87cb29bcd1.png', 'Rock', 2008, 'melancholic', 'medium', 'English'),
+    ('Under the Bridge', 'Red Hot Chili Peppers', 'Blood Sugar Sex Magik', 'https://lastfm.freetls.fastly.net/i/u/300x300/866a975e024d45e2ad50e3e0399dd45d.png', 'Rock', 2009, 'melancholic', 'low', 'English'),
+    ('Can''t Stop', 'Red Hot Chili Peppers', 'By the Way', 'https://lastfm.freetls.fastly.net/i/u/300x300/f95067353057a3c59fe6ba90469e56c6.png', 'Rock', 2009, 'motivational', 'high', 'English'),
+    ('Everlong', 'Foo Fighters', 'The Colour and the Shape', 'https://lastfm.freetls.fastly.net/i/u/300x300/dedd41ef4d48d496755da5ba046438bd.png', 'Rock', 2008, 'romantic', 'high', 'English'),
+    ('The Pretender', 'Foo Fighters', 'Echoes, Silence, Patience & Grace', 'https://lastfm.freetls.fastly.net/i/u/300x300/a1a33e78e5ee4efab5827b28776795fb.png', 'Rock', 2008, 'aggressive', 'high', 'English'),
+    ('Best of You', 'Foo Fighters', 'In Your Honor', 'https://lastfm.freetls.fastly.net/i/u/300x300/a3b076a45d944b508d4455556b96b5ad.png', 'Rock', 2008, 'motivational', 'high', 'English'),
+    ('Do I Wanna Know?', 'Arctic Monkeys', 'AM', 'https://lastfm.freetls.fastly.net/i/u/300x300/f579e414e20f40969185e41182d72472.png', 'Rock', 2013, 'dark', 'medium', 'English'),
+    ('R U Mine?', 'Arctic Monkeys', 'AM', 'https://lastfm.freetls.fastly.net/i/u/300x300/f579e414e20f40969185e41182d72472.png', 'Rock', 2012, 'romantic', 'high', 'English'),
+    ('505', 'Arctic Monkeys', 'Favourite Worst Nightmare', 'https://lastfm.freetls.fastly.net/i/u/300x300/4debfeb504dc47779f0ff3df43fd9529.png', 'Rock', 2017, 'melancholic', 'medium', 'English'),
+    ('Earquake', 'Tyler, The Creator', NULL, NULL, 'R&B', NULL, 'melancholic', 'medium', 'English'),
+    ('See You Again', 'Tyler, The Creator', 'Tiny Desk Concert', 'https://lastfm.freetls.fastly.net/i/u/300x300/2100e8bd75bc9868618e0f31abe64303.png', 'R&B', NULL, 'romantic', 'medium', 'English'),
+    ('NEW MAGIC WAND', 'Tyler, The Creator', 'IGOR', 'https://lastfm.freetls.fastly.net/i/u/300x300/e150fa362c89b8f1d92d883ae828b7ef.png', 'Hip Hop', 2019, 'aggressive', 'high', 'English'),
+    ('Thinkin Bout You', 'Frank Ocean', 'channel ORANGE', 'https://lastfm.freetls.fastly.net/i/u/300x300/553678d27570452839aec0fd0cdadd63.png', 'R&B', 2012, 'romantic', 'low', 'English'),
+    ('Pink   White', 'Frank Ocean', NULL, NULL, 'R&B', 2025, 'chill', 'low', 'English'),
+    ('Chanel', 'Frank Ocean', 'Chanel', 'https://lastfm.freetls.fastly.net/i/u/300x300/33ddc52116ff8260159ee77312efa894.png', 'R&B', 2017, 'chill', 'medium', 'English'),
+    ('Self Care', 'Mac Miller', 'Self Care', 'https://lastfm.freetls.fastly.net/i/u/300x300/5b1a6c28d090a4b1c9b179000bc49303.png', 'Hip Hop', 2022, 'melancholic', 'medium', 'English'),
+    ('The Spin', 'Mac Miller', NULL, NULL, 'Hip Hop', NULL, 'happy', 'high', 'English'),
+    ('Good News', 'Mac Miller', 'Circles', 'https://lastfm.freetls.fastly.net/i/u/300x300/1fd5bc5de116097cb008d0b09576d216.png', 'R&B', 2022, 'melancholic', 'low', 'English'),
+    ('Pumped Up Kicks', 'Foster the People', 'Torches', 'https://lastfm.freetls.fastly.net/i/u/300x300/af29e149b06245e19ecb31a1871cc4c8.png', 'Rock', 2012, 'dark', 'medium', 'English'),
+    ('Somebody That I Used to Know', 'Gotye', 'Making Mirrors', 'https://lastfm.freetls.fastly.net/i/u/300x300/85a8615eeed2cca3fe6f05869e42950e.png', 'Pop', 2011, 'melancholic', 'medium', 'English'),
+    ('Heat Waves', 'Glass Animals', 'Chilled Acoustic', 'https://lastfm.freetls.fastly.net/i/u/300x300/bd1930c6fb197736c27ba6e67c9ffb00.png', 'Pop', 2022, 'melancholic', 'medium', 'English'),
+    ('Kids', 'MGMT', 'Oracular Spectacular', 'https://lastfm.freetls.fastly.net/i/u/300x300/32774a8d1143a4a7087f4a18d5e2ede2.png', 'Rock', 2008, 'happy', 'high', 'English'),
+    ('Midnight City', 'M83', 'Hurry Up, We''re Dreaming', 'https://lastfm.freetls.fastly.net/i/u/300x300/16fdad2898a167de51428b9ccbd2317a.png', 'Pop', 2011, 'chill', 'high', 'English'),
+    ('Sail', 'AWOLNATION', 'Megalithic Symphony', 'https://lastfm.freetls.fastly.net/i/u/300x300/e422f67dbb98a959ba1f6bcbadb2439b.png', 'Rock', 2012, 'dark', 'high', 'English'),
+    ('Crazy', 'Gnarls Barkley', 'St. Elsewhere', 'https://lastfm.freetls.fastly.net/i/u/300x300/062f7dfe39df4e238ce43d318ac8a8f6.png', 'R&B', 2009, 'dark', 'medium', 'English'),
+    ('Ice Ice Baby', 'Vanilla Ice', 'To The Extreme', 'https://lastfm.freetls.fastly.net/i/u/300x300/cfbfb47dfbfb4906b455a5ec0c890eea.png', 'Hip Hop', 2010, 'happy', 'high', 'English'),
+    ('Never Gonna Give You Up', 'Rick Astley', 'Whenever You Need Somebody', 'https://lastfm.freetls.fastly.net/i/u/300x300/7eedf5854f216eba1908447afdb746d6.png', 'Pop', 2008, 'happy', 'high', 'English'),
+    ('Gangsta''s Paradise', 'Coolio', '1', 'https://lastfm.freetls.fastly.net/i/u/300x300/6389cb742ee846d28100600f70a317d5.png', 'Hip Hop', 2009, 'dark', 'medium', 'English'),
+    ('Watch Me (Whip / Nae Nae)', 'Silentó', 'Spring Break 2016', 'https://lastfm.freetls.fastly.net/i/u/300x300/45b630b12c7ff4e20cf8d5bd913cee2a.png', 'Pop', 2025, 'happy', 'high', 'English'),
+    ('Harlem Shake', 'Baauer', 'Harlem Shake', 'https://lastfm.freetls.fastly.net/i/u/300x300/dc7355eee38640198d7e8534d1972a8d.png', 'Hip Hop', 2013, 'aggressive', 'high', 'English'),
+    ('Call Me Maybe', 'Carly Rae Jepsen', 'Call Me Maybe', 'https://lastfm.freetls.fastly.net/i/u/300x300/4f36d793a96c2c9e4a7b0c1047a515a1.png', 'Pop', 2012, 'happy', 'high', 'English'),
+    ('Let Her Go', 'Passenger', 'All the Little Lights', 'https://lastfm.freetls.fastly.net/i/u/300x300/cccb9cd15cc34a7bb670fca4cba4d63c.png', 'Pop', 2013, 'melancholic', 'low', 'English'),
+    ('Riptide', 'Vance Joy', 'Dream Your Life Away', 'https://lastfm.freetls.fastly.net/i/u/300x300/8e9b587a6f577478e9e6480235811f7d.png', 'Pop', 2015, 'happy', 'medium', 'English'),
+    ('Take Me to Church', 'Hozier', 'Hozier', 'https://lastfm.freetls.fastly.net/i/u/300x300/e7c6566aab7f8c89bc79b581030cb70f.png', 'Rock', 2015, 'dark', 'medium', 'English'),
+    ('End of Beginning', 'Djo', 'DECIDE', 'https://lastfm.freetls.fastly.net/i/u/300x300/ffdc425993df98b4a3d40d92dcc2a331.png', 'Pop', 2022, 'melancholic', 'medium', 'English'),
+    ('Beautiful Things', 'Benson Boone', 'Beautiful Things', 'https://lastfm.freetls.fastly.net/i/u/300x300/8edf7cd98010d690e520aa30c264c3bd.png', 'Pop', 2024, 'romantic', 'high', 'English');
