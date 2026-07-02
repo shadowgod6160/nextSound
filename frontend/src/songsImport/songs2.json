@@ -1,0 +1,82 @@
+[
+  {
+    "title": "All the Small Things",
+    "artist": "blink-182",
+    "album": "Enema of the State",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/fa585497562506b87fd59b41dfc53ff7.png",
+    "genre": "punk rock",
+    "releaseYear": "2009"
+  },
+  {
+    "title": "What's My Age Again?",
+    "artist": "blink-182",
+    "album": "Enema of the State",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/fa585497562506b87fd59b41dfc53ff7.png",
+    "genre": "punk rock",
+    "releaseYear": "2009"
+  },
+  {
+    "title": "I Think I'm OKAY",
+    "artist": "Machine Gun Kelly",
+    "album": "Pop Punk Songs",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/ab8b7d3a45861d19c3eec6b3d4fc2592.png",
+    "genre": "",
+    "releaseYear": ""
+  },
+  {
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson",
+    "album": "Uptown Special",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/7afcad741df74bd5cb7cb24bb125c6e4.png",
+    "genre": "",
+    "releaseYear": "2015"
+  },
+  {
+    "title": "Bandit",
+    "artist": "Juice WRLD",
+    "album": "Best of 2020 Hip-Hop",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/4ac4986227785530ee5a45bee01f3776.png",
+    "genre": "",
+    "releaseYear": "2022"
+  },
+  {
+    "title": "EARFQUAKE",
+    "artist": "Tyler, The Creator",
+    "album": "IGOR",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e150fa362c89b8f1d92d883ae828b7ef.png",
+    "genre": "Neo-Soul",
+    "releaseYear": "2019"
+  },
+  {
+    "title": "Stay",
+    "artist": "Justin Bieber",
+    "album": "MuchDance 2022",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/ce8034259808e682dcb09db43ec92535.png",
+    "genre": "",
+    "releaseYear": ""
+  },
+  {
+    "title": "Antidote",
+    "artist": "Travi$ Scott",
+    "album": "Rodeo (Deluxe)",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/10b345c1b8b59d26e3c6083438169b2a.png",
+    "genre": "",
+    "releaseYear": "2023"
+  },
+  {
+    "title": "Superhero (Heroes & Villains) [with Future & Chris Brown]",
+    "artist": "Metro Boomin",
+    "album": "HEROES & VILLAINS",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/1240a338ee297d49b02b8f4e608ae49c.png",
+    "genre": "trap",
+    "releaseYear": "2022"
+  },
+  {
+    "title": "The Spins",
+    "artist": "Mac Miller",
+    "album": "K.I.D.S.",
+    "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/4cc406a032e2418daa5a768e3391820c.png",
+    "genre": "Hip-Hop",
+    "releaseYear": "2022"
+  }
+]

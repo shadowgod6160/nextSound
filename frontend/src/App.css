@@ -1,4 +1,176 @@
-#searchbox {
+body {
+    background-color: #0a0a0a;
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #e63946;
+    font-size: 3rem;
+    margin: 0 0 20px 0;
+}
+
+#appLayout {
     display: flex;
-    flex-direction: row;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+#leftPanel {
+    flex: 2;
+}
+
+#rightPanel {
+    flex: 1;
+    position: sticky;
+    top: 40px;
+    max-width: 380px;
+}
+
+#rightPanel .songCard {
+    grid-template-columns: 50px 100px 75px 30px 30px;
+}
+
+#rightPanel .albumCover {
+    grid-column: 1;
+}
+
+
+#rightPanel .songInfo p {
+    display: none;
+}
+
+#rightPanel .songInfo h3 {
+    max-width: 125px;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+    font-size: 0.85rem;
+    line-height: 1.2;
+}
+
+#rightPanel .songTags {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 4px;
+    max-width: 70px;
+}
+
+#rightPanel .songTags span {
+    font-size: 0.7rem;
+    min-width: unset;
+    padding: 2px 6px;
+}
+
+#rightPanel h2 {
+    color: #e63946;
+    margin: 0 0 5px 0;
+}
+
+#selectedTitle {
+    color: #888;
+    margin: 0 0 20px 0;
+    font-size: 0.9rem;
+}
+
+#placeholder {
+    color: #444;
+    margin-top: 80px;
+    text-align: center;
+}
+
+#searchBox {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#searchBox input, #searchBox select {
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #333;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+}
+
+#searchBox input {
+    flex: 1;
+    min-width: 150px;
+}
+
+#songBox {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.songCard {
+    display: grid;
+    grid-template-columns: 60px 260px 520px 50px 50px;
+    align-items: center;
+    gap: 15px;
+    background-color: #1a1a1a;
+    padding: 15px 20px;
+    border: 1px solid #333;
+    cursor: pointer;
+}
+
+.songCard button {
+    background: transparent;
+    border: none;
+    color: #e63946;
+    font-size: 1.8rem;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+.songCard a {
+    color: #e63946;
+    font-size: 1.8rem;
+    text-decoration: none;
+    padding: 4px 10px;
+}
+
+.songCard button, .songCard a {
+    justify-self: center;
+}
+
+.songCard:hover {
+    border-color: #e63946;
+}
+
+.albumCover {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    grid-column: 1;
+}
+
+.songInfo h3 {
+    color: #e63946;
+    margin: 0 0 4px 0;
+}
+
+.songInfo p {
+    color: #888;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.songTags {
+    display: flex;
+    gap: 10px;
+    color: #888;
+    font-size: 0.85rem;
+    flex-wrap: wrap;
+}
+
+.songTags span {
+    background: #2a2a2a;
+    padding: 4px 10px;
+    min-width: 70px;
+    text-align: center;
 }
