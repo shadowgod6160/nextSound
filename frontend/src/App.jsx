@@ -24,10 +24,13 @@ const App = () => {
     const [selectedSong, setSelectedSong] = useState(null);
 
     const filtered = songs.filter(song =>
+        (!search ||
+            song.title.toLowerCase().includes(search.toLowerCase()) ||
+            song.artist.toLowerCase().includes(search.toLowerCase()) ||
+            song.album.toLowerCase().includes(search.toLowerCase())) &&
         (!genre || song.genre.toLowerCase().replace(/[-\s]/g, '') === genre.toLowerCase().replace(/[-\s]/g, '')) &&
         (!mood || song.mood === mood) &&
         (!energy || song.energy === energy) &&
-        (!genre || song.genre === genre) &&
         (!language || song.language === language) &&
         (!showLikedOnly || song.liked)
     );
@@ -90,6 +93,7 @@ const App = () => {
                 <div id="songBox">
                     {filtered.map(song => (
                         <div key={song.id} className="songCard" onClick={() => setSelectedSong(song)}>
+                            {song.imageUrl && <img src={song.imageUrl} alt={song.title} className="albumCover" />}
                             <div className="songInfo">
                                 <h3>{song.title}</h3>
                                 <p>{song.artist} - {song.album}</p>
@@ -114,6 +118,14 @@ const App = () => {
                             }}>
                                 {song.liked ? '♥' : '♡'}
                             </button>
+                            <a
+                            href={`https://www.youtube.com/results?search_query=${encodeURIComponent(song.artist + ' ' + song.title)}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={(e) => e.stopPropagation()}
+                            >
+                            ▶
+                            </a>
                         </div>
                     ))}
                 </div>
@@ -126,6 +138,7 @@ const App = () => {
                         <p id="selectedTitle">{selectedSong.title}</p>
                         {getRecommendations(selectedSong).map(song => (
                             <div key={song.id} className="songCard" onClick={() => setSelectedSong(song)}>
+                                {song.imageUrl && <img src={song.imageUrl} alt={song.title} className="albumCover" />}
                                 <div className="songInfo">
                                     <h3>{song.title}</h3>
                                     <p>{song.artist} - {song.album}</p>
@@ -149,6 +162,14 @@ const App = () => {
                                 }}>
                                     {song.liked ? '♥' : '♡'}
                                 </button>
+                                <a
+                                href={`https://www.youtube.com/results?search_query=${encodeURIComponent(song.artist + ' ' + song.title)}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={(e) => e.stopPropagation()}
+                                >
+                                ▶
+                                </a>
                             </div>
                         ))}
                     </>
